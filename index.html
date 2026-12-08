@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Kryds og bolle</title>
+  </head>
+  <body>
+    <main>
+      <h1>Kryds og bolle</h1>
+
+      <section id="lobby-view">
+        <input id="name" placeholder="Dit navn" maxlength="20" />
+        <button id="create-btn">Opret spil</button>
+        <form id="join-form">
+          <input name="code" placeholder="Kode" maxlength="4" required />
+          <button>Join</button>
+        </form>
+        <p class="error" id="lobby-error"></p>
+      </section>
+
+      <section id="game-view" hidden>
+        <p>Kode: <strong id="code"></strong></p>
+        <p id="status"></p>
+        <div id="board"></div>
+        <p class="error" id="game-error"></p>
+        <button id="restart-btn" hidden>Spil igen</button>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
